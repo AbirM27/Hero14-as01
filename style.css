@@ -304,3 +304,38 @@
     color: #fff;
 
 }
+
+.ai-section {
+    width: 1551px;
+    height: 730px;
+    background: #ffff;
+    margin: 80px auto;
+}
+
+.ai-box {
+    width: 1479px;
+    height: 607px;
+    border: 2px dashed #7C3AED;
+    margin-left: 36px;
+    border-radius: 16px;
+    background: #EDE9FE;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ai-box h2 {
+    font-size: 63px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #7C3AED;
+    margin-bottom: 16px;
+}
+
+.ai-box p {
+    font-size: 41px;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    color: #9F67EA;
+}
